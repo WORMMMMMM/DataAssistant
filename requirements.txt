@@ -1,0 +1,36 @@
+# Web 框架
+fastapi>=0.110.0
+uvicorn>=0.29.0
+python-multipart>=0.0.9
+
+# LLM API
+openai>=1.0.0
+
+# 文档解析
+pymupdf>=1.24.0
+python-docx>=1.1.0
+
+# 向量索引
+faiss-cpu>=1.8.0
+
+# 本地 Embedding
+sentence-transformers>=2.6.0
+
+# BM25 检索
+rank-bm25>=0.2.2
+
+# 中文分词
+jieba>=0.42.1
+
+# 数据模型
+pydantic>=2.0.0
+
+# 环境变量
+python-dotenv>=1.0.0
+
+# 异步 SQLite
+aiosqlite>=0.19.0
+
+# 数值计算
+numpy>=1.24.0
+
